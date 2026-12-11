@@ -1,9 +1,8 @@
-- 👀 This is Shima here, I'm currently Research Associate in the University of Stuttgart.
-- I’m interested in applying machine learning methods where engineering and medical science collide. 
-- 💞️ I’m looking to collaborate on microstructore charasteristics analysis with deep learning approaches.
+### Hi, I'm Shima 👋
 
+I'm a PhD candidate at Stevens Institute of Technology in Hoboken, NJ, working where machine learning meets tribology and biomaterials.
 
-<!---
-ShimaRst/ShimaRst is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 🔬 **Research:** how soft, water-swollen materials such as hydrogels and contact lenses slide, wear and dry out, and what it would take for machine-learning models to predict that reliably.
+- 🧪 **Interests:** soft tribology and biotribology, surface texturing, data-driven materials design, and careful validation of ML models trained on small experimental data sets.
+- 🎓 **Before Stevens:** Research Associate at the University of Stuttgart.
+- 💞️ **Collaboration:** always happy to talk about machine learning for materials and biomedical surfaces, including deep-learning approaches to microstructure and surface characterization.
