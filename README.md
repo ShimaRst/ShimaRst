@@ -2,27 +2,32 @@
 
 <p align="center">
   <b>PhD candidate · Stevens Institute of Technology · Hoboken, NJ</b><br>
-  Machine learning × tribology × biomaterials
+  Data analysis · Machine learning · Engineering and biomedical data
 </p>
 
-### 🔬 What I work on
+### 🔍 What I do
 
-How soft, water-swollen materials such as hydrogels and contact lenses slide, wear and dry out, and what it would take for machine-learning models to predict that reliably.
+I turn messy experimental and engineering data into models people can trust: cleaning and structuring the data, building predictive models, and checking that they hold up on data they have not seen. My PhD applies this to materials and biomedical surfaces, and the same methods carry over to any field where data are small, noisy or collected in different ways.
 
-### 🧪 Interests
+### 🛠️ What I bring
 
-- Soft tribology and biotribology
-- Surface texturing and data-driven materials design
-- Careful validation of ML models trained on small experimental data sets
-- Deep learning for microstructure and surface characterization
+- Machine learning and statistical modelling
+- Model validation, uncertainty and reproducibility
+- Data analysis and visualization
+- Deep learning for images and microstructure characterization
+- Building data sets from experiments, simulations and published literature
+
+### 🌍 Areas
+
+Materials and engineering, biomaterials and medical devices, experiments and simulations, and other fields where good data are scarce and expensive.
 
 ### 🎓 Background
 
-Research Associate at the University of Stuttgart before joining Stevens.
+PhD research at Stevens Institute of Technology; previously Research Associate at the University of Stuttgart.
 
-### 💞️ Let's collaborate
+### 🤝 Open to
 
-Always happy to talk about machine learning for materials and biomedical surfaces.
+Collaborations and roles in data science, machine learning and applied research.
 
 ---
 
